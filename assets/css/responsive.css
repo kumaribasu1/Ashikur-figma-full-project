@@ -1,0 +1,353 @@
+@media (max-width: 768px) {
+    #nav{
+        padding: 10px !important;
+    }
+    #nav .menu-btn{
+        background-color: transparent;
+        line-height: 0;
+        padding: 5px;
+        border: 1px solid #353535;
+        color: #353535;
+    }
+    .offcanvas{
+        max-width: 80%;
+    }
+
+    #banner .contains{
+        padding: 30px 10px;
+        text-align: center;
+    }
+    #banner .contains h4{
+        justify-content: center;
+    }
+    #banner .contains h2{
+        font-size: 45px;
+    }
+    #banner .contains p{
+        font-size: 16px;
+    }
+    #banner .btns a:last-child{
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+/* ===== ABOUT SECTION ===== */
+.container .Ellipse{
+ display: none;
+}
+.container{
+    padding: 20px;
+}
+#about img{
+    transform: rotateY(-180deg);
+    margin-bottom: -18px;
+  }
+#about{
+    background-image: linear-gradient(to bottom,#FFCC00,#FFF5CB);
+
+}
+
+/* branding */
+.section-4{
+        padding: 0 !important;
+        margin-top: 30px !important;
+    }
+    .section-4 .Ellipse {
+        display: none;
+    }
+    .section-4 .arrow {
+        display: none;
+    }
+    .design-box {
+        flex-direction: column;
+        text-align: center;
+        background: linear-gradient(45deg, #FFCC00, #FFF5CB);
+        border-radius: 0px;
+        overflow: hidden;
+        position: relative;
+    }
+    .section-4 .container{
+        padding: 0px;
+        margin: 0;
+    }
+    .img-box {
+        order: -1;
+        margin-top: 10px;
+        margin-bottom: -15px;
+    }
+    .design-box h2 {
+        font-size: 26px;
+        padding-top: 30px;
+    }
+    .design-box p {
+        font-size: 14px;
+        line-height: 170%;
+    }
+    .project-btn {
+        font-size: 14px;
+        padding: 10px 25px;
+    }
+    .img-box img {
+        margin-bottom: -4px;
+        padding: 15px 0;
+    }
+
+/* What Do I Help */
+#website {
+        padding: 20px 10px;
+    }
+    #website .ditails {
+        text-align: center !important;
+    }
+    #website .help {
+        margin-bottom: 15px;
+        text-align: center !important;
+        font-size: 35px !important;
+    }
+    #website .ditails p {
+        font-size: 15px;
+        text-align: center !important;
+    }
+    #website .count {
+        justify-content: center !important;
+        gap: 40px;
+    }
+    #website .count h4,
+    #website .count span {
+        text-align: center !important;
+    }
+    #website .last-card {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        margin-top: 50px !important;
+    }
+    #website .last-card .small-box {
+        width: 95%;
+        margin-top: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    #website .last-card .img {
+        margin: 0 auto !important;
+        display: flex;
+        justify-content: center;
+        align-items:center;
+    }
+
+    /* experience */
+    #experience h3{
+        margin-top: -60px;
+        margin-bottom: 40px;
+    }
+    #experience .title::before{
+    top: 0;
+    left: -42px;
+    }
+    #experience .title::after{
+        top: 10px;
+        left: -32px;
+    }
+    #experience .container .row{
+        padding: 0 0 30px 50px;
+    }
+    #experience .title .linebar{
+        display: none;
+    }
+    #experience .container .row{
+        position: relative;
+    }
+    #experience .container .row::before{
+        content: "";
+        height: 100%;
+        border-right: 1px dashed #353535;
+        position: absolute;
+        left: 31px;
+        bottom: 0;
+    }
+    /* My Expert Areas */
+
+    #skills {
+        padding-top: 5px;   
+        padding-bottom: 20px; 
+        text-align: center;
+    }
+    #skills .ditails {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    #skills .ditails h4 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    #skills .ditails p {
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    #skills .ditails a {
+        font-size: 18px;
+        padding: 14px 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #skills .ditails a span {
+        margin-left: 8px;
+    }
+    #skills .nav-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    #skills .nav-tabs li button {
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+    #skills .progress {
+        height: 5px;
+        margin-bottom: 15px;
+    }
+
+    #skills .progress .progress-bar,
+    #skills .progress .progress-bar-2,
+    #skills .progress .progress-bar-3,
+    #skills .progress .progress-bar-4 {
+        height: 5px;
+    }
+
+    /* Progress headings */
+    .progress-heading span:first-child,
+    .progress-heading-2 span:first-child,
+    .progress-heading-3 span:first-child,
+    .progress-heading-4 span:first-child {
+        font-size: 16px;
+    }
+    .progress-heading span:last-child,
+    .progress-heading-2 span:last-child,
+    .progress-heading-3 span:last-child,
+    .progress-heading-4 span:last-child {
+    font-size: 16px;
+    }
+
+    #skills .tab-content {
+        margin-top: 30px;
+    }
+
+
+    /* my service */
+    .service-card {
+    padding: 10px 10px; 
+    margin: 20px 30px 0 30px;
+  }
+
+  .middle-card {
+    padding: 25px 10px;
+    margin-top: 0; 
+  }
+
+  /* Albert Walkers */
+
+.client-feedback-section {
+        padding: 50px 15px; 
+        text-align: center;
+    }
+
+    /* Heading */
+    .feedback-heading {
+        position: relative; 
+        top: 0;
+        left: 0;
+        transform: none;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .feedback-heading h2 {
+        font-size: 24px;  
+        margin-bottom: 10px;
+    }
+
+    .feedback-heading p {
+        font-size: 15px;
+        line-height: 1.5;
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    /* Client main image */
+    .client-main-img {
+        max-width: 300px; 
+        margin: 40px auto 30px auto;
+    }
+
+    /* Client quote */
+    .client-quote {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-top: 30px;
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* From My Blog Post */
+ 
+
+
+
+
+
+    
+
+  /* footer */
+
+  .footer-section {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  .footer-logo img {
+    margin: 0 auto 15px;
+  }
+  .shape {
+    display: none;
+  }
+  .footer-btn {
+    margin-bottom: 20px;
+  }
+  .footer-social {
+    margin-top: 10px;
+  }
+
+
+
+
+}
+   
+
+
+
+
+
+
+
+
+
+
